@@ -272,6 +272,7 @@ struct EdModeSwitch: View {
                         .contentShape(Capsule())
                 }
                 .buttonStyle(.plain)
+                .accessibilityAddTraits(mode == item ? .isSelected : [])
             }
         }
         .padding(3)
@@ -279,14 +280,27 @@ struct EdModeSwitch: View {
         .frame(maxWidth: 280)
         // The pill grows with text size up to a point; past that the words would no longer fit side by side.
         .dynamicTypeSize(...DynamicTypeSize.accessibility2)
-        // VoiceOver reads it as a standard segmented control ("Editor mode, Edit, selected, 1 of 2").
-        .accessibilityRepresentation {
-            Picker("Editor mode", selection: $mode) {
-                ForEach(EditorMode.allCases) { item in
-                    Text(item.title).tag(item)
+        .modifier(EdModeSegmentedAccessibility(mode: $mode))
+    }
+}
+
+/// VoiceOver reads the switch as a standard segmented control ("Editor mode, Edit, selected, 1 of 2").
+/// iOS 16 gives that stand-in control no size on screen, so there the two buttons are read as they are.
+private struct EdModeSegmentedAccessibility: ViewModifier {
+    @Binding var mode: EditorMode
+
+    func body(content: Content) -> some View {
+        if #available(iOS 17.0, *) {
+            content.accessibilityRepresentation {
+                Picker("Editor mode", selection: $mode) {
+                    ForEach(EditorMode.allCases) { item in
+                        Text(item.title).tag(item)
+                    }
                 }
+                .pickerStyle(.segmented)
             }
-            .pickerStyle(.segmented)
+        } else {
+            content
         }
     }
 }
