@@ -49,7 +49,7 @@ struct EdUnavailableView: View {
 
     var body: some View {
         VStack(spacing: CK.Space.s) {
-            Image(systemName: "doc.questionmark")
+            Image(systemName: symbolCompat("doc.questionmark", else: "questionmark.folder"))
                 .font(.system(size: 34, weight: .light))
                 .foregroundStyle(CK.Palette.graphite)
                 .accessibilityHidden(true)
