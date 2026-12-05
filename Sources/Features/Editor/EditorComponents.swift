@@ -370,7 +370,7 @@ struct EdFlowLayout: Layout {
         var rowHeight: CGFloat = 0
         for subview in subviews {
             let size = subview.sizeThatFits(.unspecified)
-            if x > bounds.minX && x + size.width > bounds.maxX {
+            if x > bounds.minX && x + size.width > bounds.maxX + 0.5 {   // + 0.5: rounding must not wrap the row that set the width
                 x = bounds.minX
                 y += rowHeight + spacing
                 rowHeight = 0
