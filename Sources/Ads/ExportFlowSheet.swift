@@ -145,7 +145,7 @@ struct ExportFlowSheet: View {
         .background(CK.Palette.ivory.ignoresSafeArea())
         .presentationDetents([.medium, .large], selection: $detent)
         .presentationDragIndicator(.visible)
-        .presentationCornerRadius(CK.Radius.sheet)
+        .presentationCornerRadiusCompat(CK.Radius.sheet)
         .interactiveDismissDisabled(phase == .loadingAd)
         .onAppear(perform: handleAppear)
         .onChangeCompat(of: rewarded.lateRewardCount) { _, _ in lateRewardArrived() }
@@ -606,7 +606,7 @@ struct ExportFlowSheet: View {
 
     private func setStatus(_ message: String) {
         paywallStatus = message
-        AccessibilityNotification.Announcement(message).post()
+        UIAccessibility.post(notification: .announcement, argument: message)
     }
 
     private func runAdFlow() async {
@@ -624,7 +624,7 @@ struct ExportFlowSheet: View {
             enterDestination()
         case .videoUnavailable(let reason):
             go(.noVideo(reason))
-            AccessibilityNotification.Announcement(reason.exportMessage).post()
+            UIAccessibility.post(notification: .announcement, argument: reason.exportMessage)
         case .offerWatchAgain:
             go(.notFinished)
         }
@@ -695,7 +695,7 @@ struct ExportFlowSheet: View {
     private func enterDestination() {
         notice = nil
         go(.destination)
-        AccessibilityNotification.Announcement(unlockedTitle).post()
+        UIAccessibility.post(notification: .announcement, argument: unlockedTitle)
         prepareFile()
     }
 
@@ -786,6 +786,6 @@ struct ExportFlowSheet: View {
 
     private func show(notice message: String) {
         notice = message
-        AccessibilityNotification.Announcement(message).post()
+        UIAccessibility.post(notification: .announcement, argument: message)
     }
 }

@@ -559,6 +559,6 @@ struct StylePanelSheet: View {
         }
         .presentationDetents([.medium, .large])
         .presentationDragIndicator(.visible)
-        .presentationBackgroundInteraction(.enabled(upThrough: .medium))
+        .backgroundInteractionThroughMediumCompat()
     }
 }

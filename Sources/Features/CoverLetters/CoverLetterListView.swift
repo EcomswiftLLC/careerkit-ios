@@ -53,7 +53,7 @@ struct CoverLetterListView: View {
         }) {
             NewCoverLetterSheet { id in pendingOpenID = id }
         }
-        .navigationDestination(item: $openedID) { id in
+        .navigationDestinationCompat(item: $openedID) { id in
             CoverLetterEditorView(letterID: id)
         }
         .confirmationDialog("Delete this cover letter?", isPresented: deleteBinding, titleVisibility: .visible, presenting: pendingDelete) { letter in
