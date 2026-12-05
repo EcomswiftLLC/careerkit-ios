@@ -2,7 +2,7 @@ name: CareerKit
 options:
   bundleIdPrefix: com.ecomswift
   deploymentTarget:
-    iOS: "17.0"
+    iOS: "16.0"
   createIntermediateGroups: true
   developmentLanguage: en
   knownRegions: [en, es, fr, de, zh-Hans]

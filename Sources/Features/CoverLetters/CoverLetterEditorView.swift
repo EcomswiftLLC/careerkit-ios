@@ -62,7 +62,7 @@ struct CoverLetterEditorView: View {
                 DraftAdoption.adopt(&current, from: latest)
             }
         }
-        .onChange(of: draft.isGone) { _, gone in
+        .onChangeCompat(of: draft.isGone) { _, gone in
             // Close any open panel so nothing keeps editing a letter that no longer exists.
             if gone { sheet = nil }
         }

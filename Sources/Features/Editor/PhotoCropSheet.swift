@@ -133,7 +133,7 @@ struct PhotoCropSheet: View {
             .gesture(dragGesture(side: side).simultaneously(with: zoomGesture(side: side)))
             .frame(maxWidth: .infinity)
             .onAppear { frameSide = side }
-            .onChange(of: side) { _, newSide in frameSide = newSide }
+            .onChangeCompat(of: side) { _, newSide in frameSide = newSide }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(Text("Photo crop area"))
             .accessibilityValue(Text("Zoom \(percent) percent"))

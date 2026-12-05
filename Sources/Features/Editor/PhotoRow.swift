@@ -97,11 +97,11 @@ struct PhotoRow: View {
                 Task { await store(cropped) }
             }
         }
-        .onChange(of: item) { _, newItem in
+        .onChangeCompat(of: item) { _, newItem in
             guard let newItem else { return }
             Task { await loadPicked(newItem) }
         }
-        .onChange(of: photoData, initial: true) { _, newData in
+        .onChangeCompat(of: photoData, initial: true) { _, newData in
             if let newData {
                 thumbnail = PhotoProcessor.previewImage(from: newData)
                 removedPhoto = nil

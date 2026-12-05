@@ -66,7 +66,7 @@ struct CKRootContainer: View {
         .task(id: appState.hasCompletedOnboarding) {
             await startAdsWhenReady()
         }
-        .onChange(of: scenePhase) { _, phase in
+        .onChangeCompat(of: scenePhase) { _, phase in
             // Save immediately whenever the app leaves the foreground.
             if phase == .background || phase == .inactive {
                 store.flushNow()

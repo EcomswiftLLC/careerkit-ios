@@ -164,7 +164,7 @@ private struct ReviewPromptHost: ViewModifier {
 
     func body(content: Content) -> some View {
         content
-            .onChange(of: center.requestCount) { _, _ in
+            .onChangeCompat(of: center.requestCount) { _, _ in
                 let action: RequestReviewAction = requestReview
                 Task { @MainActor in
                     try? await Task.sleep(nanoseconds: 1_200_000_000)

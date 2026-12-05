@@ -40,7 +40,7 @@ struct WritingAssistSheet: View {
             if model.phase == .idle { model.start() }
         }
         .onDisappear { model.cancel() }
-        .onChange(of: model.phase) { _, newPhase in
+        .onChangeCompat(of: model.phase) { _, newPhase in
             announce(newPhase)
         }
     }

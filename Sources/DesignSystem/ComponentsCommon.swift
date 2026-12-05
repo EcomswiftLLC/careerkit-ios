@@ -320,7 +320,7 @@ private struct CKToastModifier: ViewModifier {
                 }
             }
             .animation(reduceMotion ? nil : Animation.easeOut(duration: 0.25), value: message)
-            .onChange(of: message) { _, newValue in
+            .onChangeCompat(of: message) { _, newValue in
                 schedule(newValue)
             }
     }

@@ -148,7 +148,7 @@ struct ExportFlowSheet: View {
         .presentationCornerRadius(CK.Radius.sheet)
         .interactiveDismissDisabled(phase == .loadingAd)
         .onAppear(perform: handleAppear)
-        .onChange(of: rewarded.lateRewardCount) { _, _ in lateRewardArrived() }
+        .onChangeCompat(of: rewarded.lateRewardCount) { _, _ in lateRewardArrived() }
         .onDisappear { rewarded.cancelRetries() }
     }
 

@@ -12,7 +12,7 @@ struct ResumePreviewView: View {
         Group {
             if let resume {
                 PreviewPane(renderer: renderer, accessibilityName: CKPreviewNames.preview(of: resume.title))
-                    .onChange(of: resume) { _, updated in
+                    .onChangeCompat(of: resume) { _, updated in
                         renderer.schedule(delay: 0.2, work: EditorRender.work(for: updated))
                     }
                     .task(id: resumeID) {
