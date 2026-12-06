@@ -1,6 +1,6 @@
 # Resume & CV Maker: CareerKit
 
-CareerKit is a native SwiftUI resume and cover letter builder for iPhone and iPad (iOS 17 or later). The App Store name is **Resume & CV Maker: CareerKit**, the home-screen name is **CareerKit**, the bundle id is `com.ecomswift.careerkit`.
+CareerKit is a native SwiftUI resume and cover letter builder for iPhone and iPad (iOS 16 or later). The App Store name is **Resume & CV Maker: CareerKit**, the home-screen name is **CareerKit**, the bundle id is `com.ecomswift.careerkit`.
 
 - Free to download, no account. Writing, editing, previewing, cover letters and the ATS check are free.
 - Exporting a finished document uses one export. Version 1.1.0 (this branch) gets exports three ways: a rewarded video (one export, 24 hours), a consumable 3-export pack (`export_pack_3`) or Premium for unlimited exports (`premium_unlimited`), through StoreKit 2. Google AdMob also shows adaptive banners on browse screens. See `docs/EXPORT-GATE-IOS.md`.
