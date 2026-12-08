@@ -281,7 +281,9 @@ struct ProfileView: View {
             sectionHeader("Ads and exports")
         } footer: {
             if let note = exportCostNote {
+                // Graphite keeps at least 4.5:1 on the ivory background; the system footer grey does not.
                 Text(note)
+                    .foregroundStyle(CK.Palette.graphite)
             }
         }
     }
