@@ -13,7 +13,6 @@ enum CK {
         static let ink        = dynamic(light: 0x1F2421, dark: 0xF2EFE8)
         static let graphite   = dynamic(light: 0x5B605C, dark: 0xA9ADA8)
         static let forest     = dynamic(light: 0x1F4D3A, dark: 0x6FB594)
-        static let forestDeep = dynamic(light: 0x16382A, dark: 0x4C9677)
         static let champagne  = dynamic(light: 0xB89B5E, dark: 0xCDB27A)
         static let danger     = dynamic(light: 0xA33A2F, dark: 0xE28A80)
         static let onForest   = dynamic(light: 0xFFFFFF, dark: 0x0F1A14)
@@ -191,17 +190,6 @@ extension View {
     /// Standard screen background.
     func ckScreen() -> some View {
         self.background(CK.Palette.ivory.ignoresSafeArea())
-    }
-}
-
-struct SectionTitle: View {
-    let text: String
-    var body: some View {
-        Text(text)
-            .ckHeadlineFont()
-            .foregroundStyle(CK.Palette.ink)
-            .fixedSize(horizontal: false, vertical: true)
-            .accessibilityAddTraits(.isHeader)
     }
 }
 

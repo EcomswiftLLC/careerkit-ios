@@ -69,16 +69,7 @@ enum DocumentExportFormat: String, CaseIterable, Identifiable, Codable {
         }
     }
 
-    var mimeType: String {
-        switch self {
-        case .pdf: return "application/pdf"
-        case .docx: return "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        case .rtf: return "application/rtf"
-        case .txt: return "text/plain"
-        case .html: return "text/html"
-        }
-    }
-
+    #if DEBUG
     /// The uniform type identifier for the file.
     var utType: UTType {
         switch self {
@@ -96,6 +87,7 @@ enum DocumentExportFormat: String, CaseIterable, Identifiable, Codable {
             return UTType.html
         }
     }
+    #endif
 
     /// Only the PDF keeps an exact page layout, so only PDF is offered for printing.
     var supportsPrint: Bool {

@@ -40,7 +40,7 @@
   "fr": "%@, modifié le %@",
   "de": "%@, bearbeitet am %@",
   "zh-Hans": "%@，编辑于%@",
-  "_comment": "Compare preview; Cover Letters list. 1: template name, 2: date."
+  "_comment": "Cover Letters list. 1: template name, 2: date."
  },
  "%@, sorted by %@": {
   "es": "%@, ordenados por %@",
@@ -641,7 +641,7 @@
   "fr": "Comparer",
   "de": "Vergleichen",
   "zh-Hans": "比较",
-  "_comment": "Compare preview"
+  "_comment": "ATS check. Button that compares the resume with a pasted job ad."
  },
  "Compare versions": {
   "es": "Comparar versiones",
@@ -1581,13 +1581,6 @@
   "zh-Hans": "无",
   "_comment": "Cover letter editor form; New cover letter sheet"
  },
- "Not available": {
-  "es": "No disponible",
-  "fr": "Indisponible",
-  "de": "Nicht verfügbar",
-  "zh-Hans": "不可用",
-  "_comment": "Compare preview"
- },
  "Not now": {
   "es": "Ahora no",
   "fr": "Plus tard",
@@ -2239,13 +2232,6 @@
   "zh-Hans": "支持",
   "_comment": "Profile"
  },
- "Swap sides": {
-  "es": "Intercambiar lados",
-  "fr": "Inverser les côtés",
-  "de": "Seiten tauschen",
-  "zh-Hans": "交换左右",
-  "_comment": "Compare preview"
- },
  "Switching templates changes the look only. Your text stays as it is.": {
   "es": "Cambiar de plantilla solo cambia el aspecto. Tu texto no cambia.",
   "fr": "Changer de modèle modifie uniquement l’apparence. Votre texte reste tel quel.",
@@ -2456,13 +2442,6 @@
   "zh-Hans": "这份简历已不可用",
   "_comment": "Resume preview"
  },
- "This resume was deleted.": {
-  "es": "Este currículum se eliminó.",
-  "fr": "Ce CV a été supprimé.",
-  "de": "Dieser Lebenslauf wurde gelöscht.",
-  "zh-Hans": "这份简历已被删除。",
-  "_comment": "Compare preview"
- },
  "To export this document again, tap Export. Each new export starts with one short video when one is available.": {
   "es": "Para volver a exportar este documento, toca Exportar. Cada nueva exportación empieza con un breve vídeo cuando hay uno disponible.",
   "fr": "Pour exporter à nouveau ce document, touchez Exporter. Chaque nouvel export commence par une courte vidéo lorsqu’une vidéo est disponible.",
@@ -2511,13 +2490,6 @@
   "de": "Wiederherstellen",
   "zh-Hans": "取消归档",
   "_comment": "My Resumes; Resume cards and rows"
- },
- "Unavailable": {
-  "es": "No disponible",
-  "fr": "Indisponible",
-  "de": "Nicht verfügbar",
-  "zh-Hans": "不可用",
-  "_comment": "Compare preview"
  },
  "Unreadable documents": {
   "es": "Documentos ilegibles",

@@ -10,6 +10,7 @@ enum DocumentRenderer {
         return composer.render()
     }
 
+    #if DEBUG
     /// Same as `render`, and also reports where the photo and the header text were drawn on page one
     /// (page coordinates, points). Used by layout tests.
     static func renderInspecting(_ resume: Resume, template: TemplateSpec) -> (document: RenderedDocument, geometry: RenderGeometry) {
@@ -20,6 +21,7 @@ enum DocumentRenderer {
         let document: RenderedDocument = composer.render()
         return (document, geometry)
     }
+    #endif
 }
 
 /// Lays out one resume: picks the geometry for the page layout, builds flow items per column,

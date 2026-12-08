@@ -54,29 +54,9 @@ extension View {
             }
         }
     }
-
-    /// Bounce only when the content is larger than the scroll view (iOS 16.4 and later; older systems always bounce).
-    @ViewBuilder
-    func scrollBounceBasedOnSizeCompat() -> some View {
-        if #available(iOS 16.4, *) {
-            scrollBounceBehavior(.basedOnSize)
-        } else {
-            self
-        }
-    }
 }
 
 extension View {
-    /// Lets horizontal strips draw outside the scroll view (iOS 17); earlier systems clip at its edge.
-    @ViewBuilder
-    func scrollClipDisabledCompat() -> some View {
-        if #available(iOS 17.0, *) {
-            scrollClipDisabled()
-        } else {
-            self
-        }
-    }
-
     @ViewBuilder
     func presentationCornerRadiusCompat(_ radius: CGFloat) -> some View {
         if #available(iOS 16.4, *) {

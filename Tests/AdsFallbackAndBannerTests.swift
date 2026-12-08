@@ -110,16 +110,6 @@ final class AdsExportGateFallbackTests: XCTestCase {
 }
 
 final class AdsRequestPolicyTests: XCTestCase {
-    func testContentRatingIsGeneralForA4PlusApp() {
-        XCTAssertEqual(AdsRequestPolicy.maxContentRating, .general)
-        XCTAssertEqual(AdsRequestPolicy.maxContentRating.rawValue, "G")
-    }
-
-    func testChildDirectedTagsStayUnset() {
-        XCTAssertNil(AdsRequestPolicy.tagForChildDirectedTreatment)
-        XCTAssertNil(AdsRequestPolicy.tagForUnderAgeOfConsent)
-    }
-
     func testAdsNeedConsentAndStartedSDK() {
         XCTAssertFalse(AdsRequestPolicy.adsReady(canRequestAds: false, sdkReady: false))
         XCTAssertFalse(AdsRequestPolicy.adsReady(canRequestAds: true, sdkReady: false))

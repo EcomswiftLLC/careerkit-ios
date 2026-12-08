@@ -378,6 +378,7 @@ enum PhotoProcessor {
         return UIImage(cgImage: image)
     }
 
+    #if DEBUG
     /// Convenience used where only success matters.
     static func downscaledJPEG(from data: Data, maxDimension: CGFloat = PhotoProcessor.maxDimension,
                                quality: CGFloat = PhotoProcessor.defaultQuality) -> Data? {
@@ -386,6 +387,7 @@ enum PhotoProcessor {
         case .failure: return nil
         }
     }
+    #endif
 
     /// Draws the image into an opaque sRGB bitmap. Also enforces the size limit in case a decoder ignored it.
     private static func flattenedOnWhite(_ image: CGImage, maxDimension: Int) -> CGImage? {

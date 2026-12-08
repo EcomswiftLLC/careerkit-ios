@@ -14,7 +14,6 @@
 | `CoverLetterEditorView(letterID:)` | `Sources/Features/CoverLetters/CoverLetterEditorView.swift` | No ads. |
 | `ATSCheckView(resumeID:)` | `Sources/Features/ATS/ATSCheckView.swift` | Needs an enclosing NavigationStack. |
 | `TemplateThumbnail(template:size:)` | `Sources/Features/Preview/TemplateThumbnail.swift` | `size` is the thumbnail width in points. Height follows the A4 ratio. |
-| `VersionCompareView(leftID:rightID:)` | `Sources/Features/Preview/VersionCompareView.swift` | Needs an enclosing NavigationStack (toolbar button). The shell currently has its own `CompareVersionsView`; either works. |
 
 Extra public helpers other code may reuse: `CoverLetterThumbnail(template:size:)`, `PreviewPane(renderer:)`, `LivePreviewRenderer`, `EdUnavailableView`.
 
@@ -29,7 +28,7 @@ Editor
 - `WritingExamples.swift` (static library), `WritingExamplesSheet.swift`.
 - `NewResumeFlow.swift`, `BlankBuilderView.swift`, `BlankPreview.swift`.
 
-Preview: `LivePreviewRenderer.swift` (also `EditorRender`, `RenderWork`), `PDFPreview.swift`, `PreviewPane.swift`, `ResumePreviewView.swift`, `TemplateThumbnail.swift`, `VersionCompareView.swift`.
+Preview: `LivePreviewRenderer.swift` (also `EditorRender`, `RenderWork`), `PDFPreview.swift`, `PreviewPane.swift`, `ResumePreviewView.swift`, `TemplateThumbnail.swift`.
 
 CoverLetters: `CoverLetterListView.swift`, `NewCoverLetterSheet.swift`, `CoverLetterEditorView.swift`, `CoverLetterForm.swift` (form + suggestion sheet), `CoverLetterSuggestions.swift` (also `CoverLetterPrefill`), `CoverLetterTemplateSheet.swift`.
 

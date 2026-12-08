@@ -9,6 +9,7 @@ enum PDFValidator {
         return document.string ?? ""
     }
 
+    #if DEBUG
     static func validate(_ doc: RenderedDocument, resume: Resume) -> PDFValidationReport {
         guard let pdf = PDFDocument(data: doc.pdfData) else {
             return PDFValidationReport(passed: false,
@@ -74,6 +75,7 @@ enum PDFValidator {
 
         return PDFValidationReport(passed: issues.isEmpty, issues: issues, extractedText: text, pageCount: pages)
     }
+    #endif
 
     // MARK: Helpers
 

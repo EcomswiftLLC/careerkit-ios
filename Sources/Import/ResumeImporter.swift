@@ -109,9 +109,11 @@ struct ResumeImportDraft: Equatable {
         return sections.contains(where: { $0.section.hasContent })
     }
 
+    #if DEBUG
     var fallbackSection: ImportedSection? {
         return sections.first(where: { $0.isFallback })
     }
+    #endif
 
     var suggestedTitle: String {
         let name: String = personal.fullName.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -132,6 +134,7 @@ struct ResumeImportDraft: Equatable {
         return resume
     }
 
+    #if DEBUG
     /// Every piece of text in the draft, one per line. Used by tests to check nothing was dropped.
     var allText: String {
         var lines: [String] = [personal.fullName, personal.professionalTitle, personal.email, personal.phone,
@@ -150,6 +153,7 @@ struct ResumeImportDraft: Equatable {
         }
         return lines.filter { !$0.isEmpty }.joined(separator: "\n")
     }
+    #endif
 }
 
 // MARK: - Importer

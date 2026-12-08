@@ -279,7 +279,22 @@ struct ProfileView: View {
             .listRowBackground(CK.Palette.surface)
         } header: {
             sectionHeader("Ads and exports")
+        } footer: {
+            if let note = exportCostNote {
+                Text(note)
+            }
         }
+    }
+
+    /// How saving, sharing and printing are paid for, always on screen, in the same words as the welcome pages.
+    /// Nil once the person is not asked for anything (Premium, or exports left while nothing is on sale).
+    private var exportCostNote: String? {
+        if exportStore.isPremium { return nil }
+        if exportStore.offersPurchases {
+            return String(localized: "CareerKit is free to use. Saving, sharing or printing a finished document uses one export, which you can buy or earn by watching a short video.")
+        }
+        if exportStore.credits > 0 { return nil }
+        return String(localized: "CareerKit is free. Exporting a finished document needs one short rewarded video. Everything else has no ad wall.")
     }
 
     /// What the "Your exports" row says: Premium, or how many exports are left from packs.

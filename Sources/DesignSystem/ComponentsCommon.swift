@@ -345,11 +345,6 @@ extension View {
 
 // MARK: - Share sheet
 
-struct CKShareItem: Identifiable {
-    let id = UUID()
-    let url: URL
-}
-
 struct CKShareSheet: UIViewControllerRepresentable {
     let items: [Any]
 

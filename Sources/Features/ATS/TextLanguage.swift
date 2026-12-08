@@ -61,15 +61,6 @@ enum CJKText {
         return text.unicodeScalars.contains(where: { isKana($0) })
     }
 
-    /// Number of Chinese or Japanese characters in `text`.
-    static func cjkCount(_ text: String) -> Int {
-        var count: Int = 0
-        for scalar in text.unicodeScalars where isCJK(scalar) {
-            count += 1
-        }
-        return count
-    }
-
     /// Word count that also works for text without spaces. A whitespace separated token counts as one word,
     /// except that Chinese and Japanese characters count as one word per two characters (a common average).
     static func wordCount(_ text: String) -> Int {

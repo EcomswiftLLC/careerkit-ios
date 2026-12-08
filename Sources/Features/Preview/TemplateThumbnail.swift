@@ -21,11 +21,6 @@ actor ThumbnailRenderer {
         return cache
     }()
 
-    /// Empties the template thumbnail cache.
-    static func clearCache() {
-        cache.removeAllObjects()
-    }
-
     func image(key: String, width: CGFloat, scale: CGFloat, produce: @Sendable () -> RenderedDocument) -> UIImage? {
         if Task.isCancelled { return nil }
         if let cached = ThumbnailRenderer.cache.object(forKey: key as NSString) { return cached }

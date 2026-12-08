@@ -32,6 +32,7 @@ struct ExportGateLogic: Equatable, Codable {
         grants.contains { $0.documentID == documentID && Self.isValid($0, now: now) }
     }
 
+    #if DEBUG
     /// When the current grant for this document stops being valid, or nil if there is none.
     func expiryDate(for documentID: UUID, now: Date) -> Date? {
         guard let grant = grants.first(where: { $0.documentID == documentID && Self.isValid($0, now: now) }) else {
@@ -39,6 +40,7 @@ struct ExportGateLogic: Equatable, Codable {
         }
         return grant.grantedAt.addingTimeInterval(Self.lifetime)
     }
+    #endif
 
     /// Records a verified reward. A no-op when this document already has a valid grant.
     mutating func grant(for documentID: UUID, now: Date) {

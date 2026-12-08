@@ -281,14 +281,17 @@ final class DocumentStore: ObservableObject {
 
     // MARK: Backup and restore
 
+    #if DEBUG
     /// One JSON file holding every document, written to a temporary location for the share sheet.
     /// The caller removes it when the share sheet closes; stale ones are cleaned at launch.
     func makeBackupFile() throws -> URL {
         return try Self.writeBackup(snapshotForBackup())
     }
+    #endif
 
-    /// Same file as `makeBackupFile`, but the encoding and the write run off the main thread, so a large library
-    /// (up to 150 MB) never freezes the screen. The snapshot of the documents is taken on the main actor first.
+    /// One JSON file holding every document, written to a temporary location for the share sheet. The encoding and the
+    /// write run off the main thread, so a large library (up to 150 MB) never freezes the screen. The snapshot of the
+    /// documents is taken on the main actor first. The caller removes the file when the share sheet closes.
     func makeBackupFileInBackground() async throws -> URL {
         let box = BackupSnapshot(payload: snapshotForBackup())
         return try await Task.detached(priority: .userInitiated) {

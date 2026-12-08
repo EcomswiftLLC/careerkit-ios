@@ -9,6 +9,7 @@ enum DocxWriter {
     static let relNamespace = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
     static let hyperlinkType = "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
 
+    #if DEBUG
     /// Part names in the order they are written. [Content_Types].xml is first, as Office does it.
     static let partNames: [String] = [
         "[Content_Types].xml",
@@ -21,6 +22,7 @@ enum DocxWriter {
         "word/settings.xml",
         "word/_rels/document.xml.rels"
     ]
+    #endif
 
     static func data(_ document: ExportDocument, date: Date = Date()) -> Data {
         var links: [String] = []

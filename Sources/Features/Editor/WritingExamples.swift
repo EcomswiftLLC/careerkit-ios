@@ -141,6 +141,8 @@ enum WritingExamples {
         ])
     ]
 
+    #if DEBUG
     static var allSummaries: [String] { summaryCategories.flatMap { $0.items } }
     static var allAchievements: [String] { achievementCategories.flatMap { $0.items } }
+    #endif
 }

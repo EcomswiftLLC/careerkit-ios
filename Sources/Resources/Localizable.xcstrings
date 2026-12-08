@@ -804,7 +804,7 @@
       }
     },
     "%@, edited %@": {
-      "comment": "Compare preview; Cover Letters list. 1: template name, 2: date.",
+      "comment": "Cover Letters list. 1: template name, 2: date.",
       "extractionState": "manual",
       "localizations": {
         "de": {
@@ -8938,7 +8938,7 @@
       }
     },
     "Compare": {
-      "comment": "Compare preview",
+      "comment": "ATS check. Button that compares the resume with a pasted job ad.",
       "extractionState": "manual",
       "localizations": {
         "de": {
@@ -21333,36 +21333,6 @@
         }
       }
     },
-    "Not available": {
-      "comment": "Compare preview",
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht verfügbar"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No disponible"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Indisponible"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不可用"
-          }
-        }
-      }
-    },
     "Not found in the PDF text: %@": {
       "extractionState": "manual",
       "localizations": {
@@ -30931,36 +30901,6 @@
         }
       }
     },
-    "Swap sides": {
-      "comment": "Compare preview",
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seiten tauschen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Intercambiar lados"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inverser les côtés"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "交换左右"
-          }
-        }
-      }
-    },
     "Swift": {
       "extractionState": "manual",
       "localizations": {
@@ -34360,36 +34300,6 @@
         }
       }
     },
-    "This resume was deleted.": {
-      "comment": "Compare preview",
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dieser Lebenslauf wurde gelöscht."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Este currículum se eliminó."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ce CV a été supprimé."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "这份简历已被删除。"
-          }
-        }
-      }
-    },
     "This template has no photo area": {
       "extractionState": "manual",
       "localizations": {
@@ -35450,36 +35360,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "取消归档"
-          }
-        }
-      }
-    },
-    "Unavailable": {
-      "comment": "Compare preview",
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht verfügbar"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No disponible"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Indisponible"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不可用"
           }
         }
       }

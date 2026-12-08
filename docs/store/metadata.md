@@ -33,7 +33,7 @@ builder,pdf,docx,ats,keywords,curriculum vitae,student,fresher,import,job,applic
 Limit 170 characters. Can be changed at any time without a new build.
 
 ```
-30 templates, resume import, a job ad keyword check and export to PDF or Word. Free to start, with ads and optional exports. Your documents stay on your device.
+30 templates, resume import, a job ad keyword check and export to PDF or Word. Writing and editing work offline. Your documents stay on your device.
 ```
 
 ## Description
@@ -63,6 +63,8 @@ EXPORT YOUR WAY: PDF with selectable text, Word (.docx), Rich Text, plain text f
 IMPORT YOUR OLD RESUME: bring in a PDF or paste the text, check what was found section by section, and carry on editing in a template you like. Text-based PDFs work best. Scanned pages are not read.
 
 JOB AD KEYWORD CHECK: paste a job ad and see which of its key terms your resume already uses and which it leaves out. It is a reading aid, not a score. Add only what is true for you.
+
+WRITING HELP ON NEWER DEVICES: with Apple Intelligence turned on (iOS 26 or later), ask for clearer wording for your summary and bullet points. It runs on the device, and your text changes only when you accept a suggestion.
 
 Writing, editing and previewing work offline. There is no account to create, and your resumes and letters are stored on your device only.
 
@@ -157,38 +159,40 @@ google.com, pub-8621573128492952, DIRECT, f08c47fec0942fa0
 | Uses encryption | `ITSAppUsesNonExemptEncryption` is already `false` in Info.plist (standard system HTTPS only) |
 | Sign-in required | No |
 | Device families | iPhone and iPad (`TARGETED_DEVICE_FAMILY` 1,2) |
-| Minimum iOS | 17.0 |
+| Minimum iOS | 16.0 |
 
 ## Review notes for Apple
 
 ```
-Thank you for reviewing CareerKit. No sign-in or demo account is needed. There is no account system.
+No sign-in or account. CareerKit builds resumes and cover letters; documents stay on the device.
 
-What the app does: builds resumes and cover letters on device and exports them as PDF, Word, Rich Text, plain text or web page files. All documents stay on the device.
+TABS: Home, My Resumes, Templates, Cover Letters, Profile. First launch shows five welcome pages (Skip available).
 
-Monetisation: the app is free to download. It has two in-app purchases (StoreKit 2) and Google AdMob ads. Everything except taking a file out of the app is free.
-- 3 Exports (export_pack_3, consumable, USD 0.99): adds 3 exports. One export is used up only after a file was really shared, saved to Files or printed.
-- Premium (premium_unlimited, non-consumable): unlimited exports. Restore purchases is on the export sheet and in Profile.
-Prices come from the App Store. Purchases use the sandbox during review.
+CREATE: choose a template (30), Blank resume, or Import resume (a text PDF of up to 10 pages, or pasted text, then a review screen). Home and the + menu in My Resumes lead to these.
 
-Ads: Google AdMob. Two placements exist.
-1. A banner on browse screens (Home, My Resumes, Templates, Cover Letters, Profile). Never in the editor or on the preview and export screens.
-2. One rewarded video that the user opts into before exporting a finished document. One completed video covers one export of that document. The export is unlocked only after the video has been watched to the end. Creating, editing, previewing, cover letters and the ATS check never show an ad.
-There are no interstitial ads and no app-open ads.
+EDITOR: section forms with an Edit / Preview switch. Bottom bar: Template, Style, Sections (add, hide, delete, drag the handles to reorder), ATS check. "Writing examples" sits by the summary and bullet fields; cover letters have "Suggestions". Optional photo from Photos or Files; pinch and drag to crop.
 
-If no rewarded video is available when you test (new ad units can have no fill, and fill varies by region), the sheet says "No video right now" and points to the other ways to export: the 3-export pack or Premium. Please use the sandbox purchase to test the export. If the App Store has none of the products for any reason, the app says "Purchases are not available right now", hides the purchase options, and the export sheet offers Export without video, so an export is never blocked.
+ON-DEVICE WRITING HELP (only on devices with Apple Intelligence ready, iOS 26 or later): a writing help button appears by the summary and bullet points, and Profile > About shows an "On-device writing help" row. Elsewhere neither is shown. Text is not sent anywhere.
 
-Consent: on first launch the app shows the Google User Messaging Platform consent form where required, then the App Tracking Transparency prompt. Everything stays usable if the user declines both. The Profile tab has an Ad privacy choices row (shown where the consent form requires it) to change the answer, and a Report an ad row.
+ATS CHECK (editor or Home): general guidance, the text read from the PDF (Show text / Copy text, free), and "Compare with a job ad": paste an ad and tap Compare.
 
-How to test:
-1. Launch the app and finish the five short welcome pages (Skip is available).
-2. On Templates, choose any template and create a resume (sample content can be replaced; a Blank resume is also available).
-3. Edit any field. The preview updates. No ad is shown while editing.
-4. Open the ATS check from the resume to see general guidance. It is not a score from any employer system.
-5. Create a cover letter from the Cover Letters tab.
-6. Tap Export on a resume. The sheet offers 3 exports, Premium, and a short video. Buy 3 exports with a sandbox account (or watch the video to the end), pick a file type (PDF, Word, Rich Text, plain text or web page), then choose Share, Save to Files or Print (Print is for PDF). After the file is really shared or saved, the finished screen shows how many exports are left. Cancelling the share sheet uses nothing.
-6a. Profile > Restore purchases restores Premium. Used-up export packs are consumable and cannot be restored.
-7. Profile > Delete all local data (two confirmation steps, with an option to export a backup first) removes every resume and letter from the device.
+MY RESUMES: list or grid, sort, search, archived tab. The ... button, or touch and hold: Edit, Preview, Duplicate, Rename, Change template, Create new from this, Archive, Delete. In the list, swipe right to duplicate, left to archive or delete. "Compare versions" appears in the toolbar once there are two resumes.
+COVER LETTERS: swipe left or touch and hold to duplicate or delete.
+
+PROFILE: name, paper size, appearance, Export backup and Restore from backup (free), Delete all local data (two confirmations), exports and purchase rows, How exports work, Report an ad, privacy, terms, support, Rate CareerKit (opens the App Store review page). Rows for unreadable files or files from a newer version appear only if such files exist.
+
+EXPORT: the Export button in a resume, a cover letter or a resume preview. Formats: PDF, Word, Rich Text, plain text, web page; then Share, Save to Files or Print (PDF only). One export is used up only after the system reports the file shared, saved or printed.
+In-app purchases (StoreKit 2): export_pack_3 (consumable, 3 exports) and premium_unlimited (non-consumable). Restore purchases is on the export sheet and in Profile.
+
+AD FLOW: without Premium or a bought export, the sheet offers the pack, Premium, or "Watch a short video to export once" (AdMob rewarded). No video plays without that tap. A video watched to the end covers one export of that document, for 24 hours. If no video can play, the sheet says "No video right now" and offers to retry or buy.
+If the App Store cannot be reached, the sheet says "Prices are not available" with Try again. If the App Store returns no products, purchase options are hidden, and if the video then cannot play, "Export without video" is offered for that one export.
+Banner ads: end of the lists on the five tabs, never in the editor, preview or export sheet; Premium does not remove them. No interstitial or app-open ads.
+
+CONSENT: after the welcome pages, Google's consent form appears only where required, then, if ads are allowed, the App Tracking Transparency prompt. Declining keeps every feature. Where required, Profile has "Ad privacy choices".
+
+RATING: Apple's system prompt only, after a completed export, from the second launch, once there are 2 completed exports or 3 days of use; at most once per version and not within 10 minutes of a failed export. Apple decides whether it appears.
+
+No keyboard shortcuts and no drag and drop between apps.
 
 Contact: support@ecomswiftllc.com
 ```
